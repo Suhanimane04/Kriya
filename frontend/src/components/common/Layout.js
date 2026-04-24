@@ -9,10 +9,9 @@ const NAV_ITEMS = [
   { path: "/tasks",     icon: "✓",  label: "Tasks"      },
   { path: "/team",      icon: "👥", label: "Team"       },
   { path: "/reports",   icon: "📋", label: "Reports"    },
-<<<<<<< HEAD
+
   { path: "/profile",   icon: "⚙️", label: "Profile"    },
-=======
->>>>>>> 139fa618a66fc91aeb1c96cc7f27097a2e318bda
+
 ];
 
 export default function Layout({ children }) {

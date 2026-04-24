@@ -1,11 +1,11 @@
 import axios from "axios";
 
 const api = axios.create({
-<<<<<<< HEAD
+
   baseURL: "/api",
-=======
+
   baseURL: "https://kriya-production-75bc.up.railway.app/api",
->>>>>>> 139fa618a66fc91aeb1c96cc7f27097a2e318bda
+
   headers: { "Content-Type": "application/json" },
 });
 
@@ -26,11 +26,10 @@ api.interceptors.response.use(
       window.location.href = "/login";
     }
     return Promise.reject(err);
-<<<<<<< HEAD
+
   }
-=======
-  },
->>>>>>> 139fa618a66fc91aeb1c96cc7f27097a2e318bda
+
+  
 );
 
 export default api;

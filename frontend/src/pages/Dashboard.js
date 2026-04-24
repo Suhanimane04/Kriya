@@ -4,10 +4,8 @@ import { useAuth } from "../context/AuthContext";
 import { StatCard, Avatar, StatusBadge, PriorityBadge, Spinner, Empty } from "../components/common/UI";
 import { STATUS_LABELS, STATUS_STYLES, TEAM_COLORS, formatDate, isOverdue, MOOD_OPTIONS } from "../utils/constants";
 import api from "../utils/api";
-<<<<<<< HEAD
 import SpecialDays from "../components/dashboard/SpecialDays";
-=======
->>>>>>> 139fa618a66fc91aeb1c96cc7f27097a2e318bda
+
 
 export default function Dashboard() {
   const { user } = useAuth();
@@ -133,12 +131,11 @@ export default function Dashboard() {
         )}
       </div>
 
-<<<<<<< HEAD
+
       {/* Special Days */}
       <SpecialDays />
 
-=======
->>>>>>> 139fa618a66fc91aeb1c96cc7f27097a2e318bda
+
       {/* Recent Tasks */}
       <div className="card" style={{ marginBottom: 20 }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 16 }}>
